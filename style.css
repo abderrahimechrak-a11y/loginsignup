@@ -1,0 +1,159 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #fff7cc; /* jaune très clair */
+    margin: 0;
+    padding: 0;
+}
+
+.card {
+    width: 400px;
+    margin: 40px auto;
+    padding: 25px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.logo {
+    width: 60px;
+    height: 60px;
+    background: #ffcc00;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    font-size: 22px;
+    margin-right: 15px;
+}
+
+form div {
+    margin-bottom: 15px;
+}
+
+label {
+    font-weight: bold;
+    color: #444;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid #ffcc00;
+    border-radius: 8px;
+    margin-top: 5px;
+    outline: none;
+}
+
+input:focus {
+    border-color: #ff9900;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background: #ffcc00;
+    color: black;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+button:hover {
+    background: #ffb700;
+}
+
+.note {
+    font-size: 12px;
+    text-align: center;
+    margin-top: 10px;
+    color: #666;
+}
+
+.message_error {
+    color: red;
+    font-weight: bold;
+}
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff8dc; /* jaune clair */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.card {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0px 5px 20px rgba(0,0,0,0.1);
+    width: 350px;
+}
+
+.brand .logo {
+    font-size: 36px;
+    font-weight: bold;
+    color: #f4c430; /* jaune doré */
+    text-align: center;
+}
+
+.brand h1 {
+    text-align: center;
+    margin: 10px 0 5px;
+}
+
+.brand p {
+    text-align: center;
+    font-size: 14px;
+    color: #555;
+}
+
+form div {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+input[type="email"],
+input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background-color: #f4c430; /* jaune */
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #e5b91b;
+}
+
+.message_error {
+    color: red;
+    text-align: center;
+    font-size: 14px;
+    margin-top: 10px;
+}
+
